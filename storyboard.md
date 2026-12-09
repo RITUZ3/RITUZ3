@@ -5,16 +5,18 @@
 
 ## Как генерировать
 
-1. Один раз сделать **референсы персонажей и чипа** (ниже) и закрепить их как персонажей в генераторе (в Higgsfield это Elements / Soul ID), чтобы лицо не менялось от кадра к кадру. **Лицо героини берётся строго с видео-референса**, поэтому в промптах её черты лица не описываются: только волосы, одежда и чип.
-2. Для каждого кадра сгенерировать **стартовый кадр** (Image prompt), затем **анимировать его** (Motion prompt, image-to-video).
-3. Модели обычно отдают клипы от 4–5 секунд. Генерируйте минимальную длину и вырезайте нужный кусок при монтаже.
-4. Промпты на английском: модели понимают их точнее. **Русский текст** (уведомление, цифры часов) и **реплики** надёжнее добавить при монтаже.
+1. **Модель:** Seedance 2.5, режим `omni_reference`, 9:16, 1080p.
+2. **Лицо героини** берётся строго с видео-референса `face_reference.mp4` (13.8 с, 1080p). Он прикладывается к каждому кадру с ней как `video_references`. В промпте она называется «the woman from the reference video», черты лица текстом не описываются: только волосы, одежда и чип.
+3. **Волосы светлые, длинные. Одежда стильная** у обоих.
+4. **Героя** после кадра 1 берём из готового кадра 1 как `image_references`, чтобы его лицо не менялось.
+5. Seedance принимает один промпт на клип: Image prompt и Motion prompt ниже склеиваются в один (сначала кадр, потом действие). Минимальная длина клипа 4 секунды, лишнее обрезается при монтаже.
+6. Промпты на английском: модели понимают их точнее. **Русский текст** (уведомление, цифры часов) надёжнее добавить при монтаже.
 
 ## Обзор
 
 | # | Время | Длит. | План | Что в кадре |
 |---|---|---|---|---|
-| 1 | 0:00–0:01.5 | 1.5 с | средне-общий | Он в дверях с сумкой: «Я ухожу» |
+| 1 | 0:00–0:01.5 | 1.5 с | через её плечо | Он в дверях с сумкой: «Я ухожу» |
 | 2 | 0:01.5–0:03 | 1.5 с | крупный, профиль | Она касается чипа, янтарный → голубой, лицо разглаживается |
 | 3 | 0:03–0:05 | 2.0 с | крупный, анфас | «Ок. Ключи оставь на тумбочке» |
 | 4 | 0:05–0:06 | 1.0 с | средне-крупный | Его шок |
@@ -54,14 +56,14 @@
 ## Референсы (сделать один раз)
 
 ### Она
-**Лицо строго по видео-референсу:** черты лица не меняются ни в одном кадре. **Волосы длинные.** Цвет волос подставим по видео.
+**Лицо строго по видео-референсу:** черты лица не меняются ни в одном кадре. **Волосы светлые, длинные. Одежда стильная.**
 ```
-Character reference sheet, photorealistic. The woman from the attached face reference: keep her facial features exactly the same (face shape, eyes, nose, lips, brows, skin). Long dark brown hair falling well past her shoulders, tucked behind her left ear on one side. A small fingernail-sized round matte-silver chip embedded at her left temple, with a thin ring-shaped LED glowing soft amber. Oversized soft grey knit sweater. Front view, left profile, three-quarter view, neutral studio background, soft even light.
+Character reference sheet, photorealistic. The woman from the attached face reference: keep her facial features exactly the same (face shape, eyes, nose, lips, brows, skin). Long light blonde hair falling well past her shoulders, tucked behind her left ear on one side. A small fingernail-sized round matte-silver chip embedded at her left temple, with a thin ring-shaped LED glowing soft amber. Elegant ivory silk blouse. Front view, left profile, three-quarter view, neutral studio background, soft even light.
 ```
 
 ### Он
 ```
-Character reference sheet, photorealistic. A man in his early 30s, short dark hair, light stubble, tired brown eyes, dark navy jacket over a plain grey t-shirt, black duffel bag on his shoulder. Front view, profile, three-quarter view, neutral studio background, soft even light.
+Character reference sheet, photorealistic. A man in his early 30s, short dark hair, light stubble, tired brown eyes, tailored charcoal wool coat over a black turtleneck, black leather weekender bag on his shoulder. Front view, profile, three-quarter view, neutral studio background, soft even light.
 ```
 
 ### Чип (макро, два состояния)
@@ -74,21 +76,15 @@ Extreme macro close-up of a small round matte-silver chip embedded in the skin o
 ## Акт 1 · 0:00–0:03 · «Я ухожу»
 
 ### Кадр 1 · 0:00–0:01.5 · Он в дверях
-**План:** средне-общий, из глубины квартиры, как будто её глазами.
-**Действие:** он стоит в открытой входной двери с сумкой на плече и говорит: «Я ухожу».
+**План:** через её плечо. На переднем плане размыто её спина и длинные светлые волосы, лица не видно. В фокусе он в открытой двери.
+**Действие:** он стоит с сумкой на плече и говорит: «Я ухожу».
 **Звук:** тихий фон квартиры, его голос.
+**Настройки:** Seedance 2.5 · omni_reference · 4 с · 1080p · 9:16 · со звуком · video_references: `face_reference.mp4`
 
-**Image prompt**
+**Промпт (Seedance 2.5)**
 ```
-Vertical 9:16 cinematic frame. A man in his early 30s, short dark hair, light stubble, dark navy jacket, black duffel bag over his shoulder, stands in the open front door of a small modern apartment, looking back into the hallway with a heavy, decided expression. A small wooden entryway console table stands by the door. Evening, warm tungsten light from a hallway lamp. Shot from inside the apartment, from her point of view, medium-wide. 35mm film look, shallow depth of field, photorealistic.
+Vertical 9:16 cinematic shot, 35mm film look, shallow depth of field, photorealistic, intimate drama. Evening in a stylish minimalist modern apartment, warm tungsten light from a hallway lamp. Over-the-shoulder shot from behind the woman from the reference video: she stands in the foreground, softly out of focus, seen from behind and slightly to the side, only the edge of her cheek visible; long light blonde hair falling well past her shoulders, elegant ivory silk blouse. In sharp focus in the background, a handsome man in his early 30s with short dark hair and light stubble, wearing a tailored charcoal wool coat over a black turtleneck, a black leather weekender bag over his shoulder, stands in the open front door next to a small wooden entryway console table. He looks at her with a heavy, decided expression, takes a short breath and quietly says in Russian: «Я ухожу». Static camera with subtle handheld breathing. Quiet apartment room tone, no music.
 ```
-
-**Motion prompt**
-```
-He holds her gaze, takes a short breath and quietly says one short sentence. Minimal movement, static camera with subtle handheld breathing.
-```
-
-> Реплику можно наложить голосом: на средне-общем плане рот почти не виден, точная синхронизация губ не нужна.
 
 ### Кадр 2 · 0:01.5–0:03 · Касание чипа
 **План:** крупный, её левый профиль, в фокусе висок с чипом.
@@ -97,7 +93,7 @@ He holds her gaze, takes a short breath and quietly says one short sentence. Min
 
 **Image prompt**
 ```
-Vertical 9:16 cinematic close-up, left profile of the woman from the face reference, long dark brown hair falling well past her shoulders, tucked behind her left ear on one side, grey knit sweater. Her eyes are glassy, on the edge of tears, lips trembling. A small fingernail-sized round matte-silver chip at her left temple glows warm amber. Her index finger is raised toward it. Warm tungsten evening light, 35mm film look, very shallow depth of field, photorealistic.
+Vertical 9:16 cinematic close-up, left profile of the woman from the face reference, long light blonde hair falling well past her shoulders, tucked behind her left ear on one side, elegant ivory silk blouse. Her eyes are glassy, on the edge of tears, lips trembling. A small fingernail-sized round matte-silver chip at her left temple glows warm amber. Her index finger is raised toward it. Warm tungsten evening light, 35mm film look, very shallow depth of field, photorealistic.
 ```
 
 **Motion prompt**
@@ -118,7 +114,7 @@ Her fingertip presses the chip at her temple. The amber LED ring flickers once a
 
 **Image prompt**
 ```
-Vertical 9:16 cinematic close-up, frontal. The woman from the face reference, long dark brown hair falling well past her shoulders, tucked behind her left ear on one side, grey knit sweater. Her face is completely calm and emotionless, dry eyes, relaxed brow, looking straight at someone just off camera. A small round matte-silver chip at her left temple glows cold pale blue. Cool desaturated grey-blue light, apartment hallway softly out of focus behind her. 35mm film look, photorealistic.
+Vertical 9:16 cinematic close-up, frontal. The woman from the face reference, long light blonde hair falling well past her shoulders, tucked behind her left ear on one side, elegant ivory silk blouse. Her face is completely calm and emotionless, dry eyes, relaxed brow, looking straight at someone just off camera. A small round matte-silver chip at her left temple glows cold pale blue. Cool desaturated grey-blue light, apartment hallway softly out of focus behind her. 35mm film look, photorealistic.
 ```
 
 **Motion prompt**
@@ -135,7 +131,7 @@ She says a short sentence in a flat, polite, perfectly even voice, as if talking
 
 **Image prompt**
 ```
-Vertical 9:16 cinematic medium close-up. A man in his early 30s, short dark hair, light stubble, dark navy jacket, black duffel bag strap on his shoulder, standing in an apartment doorway. He stares at someone off camera in stunned disbelief, lips slightly parted, eyes searching. Cool desaturated grey-blue light, 35mm film look, shallow depth of field, photorealistic.
+Vertical 9:16 cinematic medium close-up. A man in his early 30s, short dark hair, light stubble, tailored charcoal wool coat over a black turtleneck, black leather weekender bag strap on his shoulder, standing in an apartment doorway. He stares at someone off camera in stunned disbelief, lips slightly parted, eyes searching. Cool desaturated grey-blue light, 35mm film look, shallow depth of field, photorealistic.
 ```
 
 **Motion prompt**
@@ -165,7 +161,7 @@ The hand sets the keys down and pulls away. In the blurred background a man's fi
 
 **Image prompt**
 ```
-Vertical 9:16 cinematic medium shot from her left side. The woman from the face reference, long dark brown hair falling well past her shoulders, tucked behind her left ear on one side, grey knit sweater, stands at a minimalist kitchen sink rinsing a single white ceramic cup under running water. Her face is calm and completely dry, no tears. A small round matte-silver chip at her left temple glows cold pale blue. Clean, sterile, cool grey-blue light, 35mm film look, photorealistic.
+Vertical 9:16 cinematic medium shot from her left side. The woman from the face reference, long light blonde hair falling well past her shoulders, tucked behind her left ear on one side, elegant ivory silk blouse, stands at a minimalist kitchen sink rinsing a single white ceramic cup under running water. Her face is calm and completely dry, no tears. A small round matte-silver chip at her left temple glows cold pale blue. Clean, sterile, cool grey-blue light, 35mm film look, photorealistic.
 ```
 
 **Motion prompt**
@@ -182,7 +178,7 @@ She calmly and precisely rinses the cup, turns it once under the water and place
 ### Кадр 7 · 0:09–0:10 · Работа
 **Image prompt**
 ```
-Vertical 9:16 bright cinematic shot. The woman from the face reference, long dark brown hair falling well past her shoulders, tucked behind her left ear on one side, crisp white shirt, confidently presents to colleagues in a sunlit glass office; colleagues nod and smile. A small round matte-silver chip at her left temple glows cold pale blue. High-key, slightly overexposed, polished commercial look, photorealistic.
+Vertical 9:16 bright cinematic shot. The woman from the face reference, long light blonde hair falling well past her shoulders, tucked behind her left ear on one side, a tailored cream blazer over a silk top, confidently presents to colleagues in a sunlit glass office; colleagues nod and smile. A small round matte-silver chip at her left temple glows cold pale blue. High-key, slightly overexposed, polished commercial look, photorealistic.
 ```
 
 **Motion prompt**
@@ -193,7 +189,7 @@ She gestures at a screen with assured ease, a colleague nods approvingly. Quick,
 ### Кадр 8 · 0:10–0:11 · Спортзал
 **Image prompt**
 ```
-Vertical 9:16 bright cinematic shot. The woman from the face reference, long dark brown hair in a low ponytail, black sports top, running on a treadmill in a bright modern gym with floor-to-ceiling windows, steady and effortless, perfectly focused. A small round matte-silver chip at her left temple glows cold pale blue. High-key, slightly overexposed, polished commercial look, photorealistic.
+Vertical 9:16 bright cinematic shot. The woman from the face reference, long light blonde hair in a low ponytail, a sleek black designer sports set, running on a treadmill in a bright modern gym with floor-to-ceiling windows, steady and effortless, perfectly focused. A small round matte-silver chip at her left temple glows cold pale blue. High-key, slightly overexposed, polished commercial look, photorealistic.
 ```
 
 **Motion prompt**
@@ -204,7 +200,7 @@ She runs at a steady, even pace, breathing calmly, no sign of strain. Camera tra
 ### Кадр 9 · 0:11–0:12 · Подруги
 **Image prompt**
 ```
-Vertical 9:16 bright cinematic shot. The woman from the face reference, long dark brown hair falling well past her shoulders, tucked behind her left ear on one side, black top, laughing with two girlfriends at a sunny café table with drinks. A small round matte-silver chip at her left temple glows cold pale blue. Golden afternoon light, high-key, polished commercial look, photorealistic.
+Vertical 9:16 bright cinematic shot. The woman from the face reference, long light blonde hair falling well past her shoulders, tucked behind her left ear on one side, an elegant black slip dress, laughing with two girlfriends at a sunny café table with drinks. A small round matte-silver chip at her left temple glows cold pale blue. Golden afternoon light, high-key, polished commercial look, photorealistic.
 ```
 
 **Motion prompt**
@@ -245,7 +241,7 @@ The phone screen lights up with the notification banner. After a beat, a woman's
 
 **Image prompt**
 ```
-Vertical 9:16 cinematic wide shot from above the bed. A dark bedroom at night, cold blue moonlight through sheer curtains. The woman from the face reference, with long dark brown hair, sleeps peacefully, lying on her right side on one half of a double bed, her left temple facing up. The other pillow is empty and untouched. A tiny cold pale blue LED glows at her left temple in the dark. Low-key, deep shadows, 35mm film look, photorealistic.
+Vertical 9:16 cinematic wide shot from above the bed. A dark bedroom at night, cold blue moonlight through sheer curtains. The woman from the face reference, with long light blonde hair, sleeps peacefully, lying on her right side on one half of a double bed, her left temple facing up. The other pillow is empty and untouched. A tiny cold pale blue LED glows at her left temple in the dark. Low-key, deep shadows, 35mm film look, photorealistic.
 ```
 
 **Motion prompt**
@@ -277,7 +273,7 @@ Vertical 9:16 extreme close-up of a minimalist digital alarm clock on a dark nig
 
 **Image prompt**
 ```
-Vertical 9:16 extreme close-up of a sleeping face of the woman from the face reference on a pillow in a dark bedroom at night, eyes closed, long dark brown hair spread over the pillow, lying on her right side. A small round matte-silver chip at her left temple glows cold pale blue, the only light in the frame. Low-key, deep shadows, photorealistic.
+Vertical 9:16 extreme close-up of a sleeping face of the woman from the face reference on a pillow in a dark bedroom at night, eyes closed, long light blonde hair spread over the pillow, lying on her right side. A small round matte-silver chip at her left temple glows cold pale blue, the only light in the frame. Low-key, deep shadows, photorealistic.
 ```
 
 **Motion prompt**
