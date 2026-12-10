@@ -51,6 +51,15 @@
 
 **Звук.** После касания чипа звук «глохнет» (срезать верха, сухой фон комнаты). В кадрах 7–10 бодрая, немного «стоковая» музыка, которая обрывается на 0:14. Финал: тишина, сигнал чипа, чёрный экран и один всхлип.
 
+**Реализм — главный критерий.** Картинка должна выглядеть как кадр из настоящего фильма, а не как нейросеть. В конец каждого промпта добавляется блок:
+```
+Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores and fine facial hair, no beauty filter, no retouching, no plastic or waxy skin. Realistic eyes with natural moisture, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
+```
+Чип тоже должен выглядеть правдоподобно, как настоящий медицинский имплант, а не неоновая игрушка:
+```
+The chip looks like a real small medical implant: matte metal set flush into the skin, with a natural skin edge around it; its LED is dim and subtle, not neon.
+```
+
 ---
 
 ## Референсы (сделать один раз)
