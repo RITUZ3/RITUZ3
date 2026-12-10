@@ -177,6 +177,21 @@ Vertical 9:16 cinematic insert shot. Close-up of a small wooden entryway console
 The hand sets the keys down and pulls away. In the blurred background a man's figure turns and walks out through the door, and the door closes behind him. Static camera, focus stays on the keys.
 ```
 
+### Кадры 4 + 5 одной генерацией (выбранный вариант)
+Одна генерация на 4 секунды со склейкой внутри: сначала его шок (≈ 2.7 с, через её плечо), затем деталь с ключами на тумбочке и закрывающейся дверью (≈ 1.3 с).
+
+**Настройки:** Seedance 2.5 · omni_reference · 4 с · 1080p · 9:16 · со звуком · video_references: кадр 1
+
+**Промпт (Seedance 2.5)**
+```
+Two shots joined by a hard cut, vertical 9:16. The same man, the same evening apartment and the same moment as in the reference video: short dark hair, light stubble, the same tailored charcoal wool coat over a black turtleneck, the same black leather weekender bag in his hand, the same open front door, the same small wooden entryway console table by the door, the same warm hallway lighting. Keep his face exactly as in the reference video. Shot 1, about 1.5 seconds: medium close-up of the man standing by the open front door. He stares at the woman just off camera in stunned disbelief, lips slightly parted, eyes searching her face. He freezes for a beat, then blinks and slowly exhales, his shoulders drop slightly. Shot 2, about 2.5 seconds: close-up insert of the small wooden entryway console table by the front door. His hand takes a ring of house keys out of his coat pocket and sets them down on the table; the keys clink. In the soft out-of-focus background he turns and walks out through the open door, and the door closes behind him. Static camera, focus stays on the keys. Sound: quiet room tone, the clink of the keys, the click of the door closing. No dialogue, no music. Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores, no beauty filter, no retouching, no plastic or waxy skin, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
+```
+
+### Голос чипа
+Seed Audio 1.0, скорость речи −15. Два голоса на выбор: Vesper и Elena.
+- Кадр 2, когда огонёк становится голубым: «Чувства отключены.» На экране на секунду надпись `ЧУВСТВА: ВЫКЛ`.
+- Кадр 13, в 03:00, перед тем как открываются глаза: «Чувства включены.» На экране `ЧУВСТВА: ВКЛ`.
+
 ### Кадр 6 · 0:07–0:09 · Чашка
 **План:** средний, с её левой стороны, чтобы был виден чип.
 **Действие:** она спокойно моет одну чашку и ставит её на сушилку. Ни одной слезинки.
