@@ -24,8 +24,8 @@
 | 6 | 0:07–0:09 | 2.0 с | средний, сбоку | Она моет чашку, сухие глаза |
 | 7 | 0:09–0:10 | 1.0 с | средний | Работа: уверенная презентация |
 | 8 | 0:10–0:11 | 1.0 с | средний | Спортзал: беговая дорожка |
-| 9 | 0:11–0:12 | 1.0 с | средний | Смех с подругами в кафе |
-| 10 | 0:12–0:14 | 2.0 с | деталь | Уведомление на телефоне, она смахивает его |
+| 9 | 0:11–0:12 | 1.0 с | средний | Вечер: ресторан, смех с подругами |
+| 10 | 0:12–0:14 | 2.0 с | деталь | SMS от него: «Ты даже не заплакала.», она смахивает его |
 | 11 | 0:14–0:15.5 | 1.5 с | общий, сверху | Ночь, она спит, вторая подушка пустая |
 | 12 | 0:15.5–0:17 | 1.5 с | деталь | Часы 02:59 → 03:00 |
 | 13 | 0:17–0:18.5 | 1.5 с | очень крупный | Чип голубой → янтарный, глаза открываются |
@@ -262,6 +262,8 @@ The friends burst into laughter; she laughs along, head tilted back, a perfect l
 **План:** деталь, телефон на столе в кафе.
 **Действие:** экран загорается с маленьким уведомлением. Через мгновение её палец не глядя смахивает его.
 **Текст (накладывается при монтаже):** «Чувства будут включены автоматически в 03:00»
+
+> **Заменено** (см. «Кадры 9 + 10: ресторан и SMS»): вместо системного уведомления о 03:00 приходит SMS от него.
 **Звук:** тихий системный «дзынь», музыка продолжается.
 
 **Image prompt**
@@ -287,6 +289,31 @@ The phone screen lights up with the notification banner. After a beat, a woman's
 ```
 Four short shots joined by hard cuts, vertical 9:16, one bright 'perfect day' montage on the next day. The woman from the first reference video in every shot: keep her face and identity exactly as in it, do not change any of her facial features. In every shot she has the same long light blonde hair, the same gold earring with a small round pendant, the same long milky-white almond-shaped nails, and the exact same chip at her left temple as in the second reference video, glowing cold pale blue, identical in size, shape and position. She has a beautiful slim, toned hourglass figure: a narrow waist and full, rounded hips and glutes. Her expression is pleasant and composed, but strangely flat. Shot 1, about 1.5 seconds: a sunlit glass office in the daytime. Wearing a tailored black blazer cinched at the waist over a white silk top and high-waisted black trousers, hair loose, she confidently presents to colleagues, gesturing at a screen; the colleagues nod and smile. Smooth sideways dolly. Shot 2, about 1.5 seconds: a bright modern gym with floor-to-ceiling windows. Wearing a fitted black designer sports set, a cropped top and high-waisted leggings, hair in a sleek high ponytail, she runs on a treadmill at a steady, effortless pace, seen from the side. Shot 3, about 1.5 seconds: a sunny cafe terrace in golden afternoon light. Wearing an elegant fitted black satin slip dress and a thin gold necklace, hair loose, she laughs with two girlfriends over drinks, head tilted back. Shot 4, about 1.5 seconds: close-up insert of a smartphone lying face up on the same cafe table next to a glass of iced coffee. Its lock screen lights up with a single small system notification banner with a tiny round chip icon; the banner text area is blank. Her fingertip with a long milky-white almond-shaped nail casually swipes it away. Bright high-key light, slightly overexposed, polished commercial look. Sound: light ambient sound of each place, no dialogue, no music. Ultra-realistic live-action footage, shot on ARRI Alexa. Natural skin texture with visible pores, no beauty filter, no retouching, no plastic or waxy skin, realistic hands with five natural fingers each, natural micro-expressions, subtle film grain, true-to-life colors.
 ```
+
+### Кадры 9 + 10: ресторан и SMS (выбранный вариант)
+Кафе и платье-комбинация из монтажа 7–10 заменены. Теперь вечер в ресторане с двумя подругами, на ней чёрное облегающее закрытое платье. Телефон показывает **SMS от него**, системного уведомления о 03:00 нет (вариант «Б»): зритель узнаёт о 03:00 из финала.
+
+- **Генерация:** Seedance 2.5 · omni_reference · 4 с · 1080p · 9:16 · со звуком · 64 кредита. video_references: `face_reference.mp4` + продолжение кадра 2. Job `8ae5b0ef-716f-49c1-96fb-56dc4f85774f`.
+- **Склейка внутри клипа** на 1.875 с: ресторан 1.9 с, затем телефон 2.1 с.
+- **SMS** нарисовано и вклеено в плашку на экране при постобработке (модель пишет буквы кашей):
+  - **отправитель:** «Любимый ❤»;
+  - **текст:** «Ты даже не заплакала.»;
+  - **время:** «сейчас»;
+  - **иконка:** круглый аватар «Л» со значком «Сообщений».
+- **Как вклеено:**
+  - перспектива по плашке экрана, свет и цвет взяты с экрана;
+  - глубина резкости: левый край резче;
+  - палец проходит поверх плашки;
+  - своя анимация: плашка появляется и при смахивании уезжает вверх и тает.
+- **Наезд и удержание:** цифровой наезд на телефон до 2.2×, чтобы текст читался. Момент, пока плашка видна без пальца, растянут с 0.75 до ~1.7 с.
+- **Файлы:** `shot09_10_rest_sms.mp4` (5.1 с: ресторан + телефон), `shot10_phone_sms.mp4` (3.2 с, только телефон).
+
+**Промпт (Seedance 2.5)**
+```
+Two shots joined by a hard cut, vertical 9:16, the evening of the same 'perfect day'. The woman from the first reference video: keep her face and identity exactly as in it, do not change any of her facial features. The same long light blonde hair worn loose, the same gold earring with a small round pendant, the same long milky-white almond-shaped nails, and the exact same chip at her left temple as in the second reference video, glowing cold pale blue, identical in size, shape and position. She has a beautiful slim, toned hourglass figure: a narrow waist and full, rounded hips and glutes. She wears an elegant black figure-hugging midi dress with a high neck and long sleeves, fully closed. Shot 1, about 2 seconds: an upscale restaurant in the evening, warm candlelight, soft bokeh of warm lights behind. She sits at a table with two girlfriends over dinner and wine; the friends laugh and she laughs along with her head tilted back, a perfect laugh. Slow push-in. Shot 2, about 2 seconds: close-up insert of her smartphone lying face up on the same restaurant table next to a glass of red wine, candlelight reflecting on it. The phone shows a plain dark lock screen; a blank light-grey notification banner with no text slides in at the top. After a beat, her fingertip with a long milky-white almond-shaped nail casually swipes it away without hesitation. Static camera. Warm, polished, high-end look. Sound: soft restaurant ambience, laughter, clinking glasses, a quiet message notification sound. No dialogue, no music. Ultra-realistic live-action footage, shot on ARRI Alexa. Natural skin texture with visible pores, no beauty filter, no retouching, no plastic or waxy skin, realistic hands with five natural fingers each, natural micro-expressions, subtle film grain, true-to-life colors.
+```
+
+> В ресторане серьги получились золотыми кольцами, а не с круглой подвеской. Вне дома это допустимо: образ другой.
 
 ## Акт 4 · 0:14–0:20 · 03:00
 
@@ -354,7 +381,7 @@ The LED at her temple flickers and switches from cold blue to warm amber, castin
 
 ## Монтаж и постпродакшн
 
-- **Текст:** уведомление (кадр 10) и, если нужно, цифры часов (кадр 12).
+- **Текст:** SMS от него в кадре 10 (уже вклеено), подписи чипа `ЧУВСТВА: ВЫКЛ` / `ЧУВСТВА: ВКЛ`. Цифры часов уже на картинках.
 - **Реплики:** «Я ухожу» (кадр 1, можно голосом без синхронизации губ) и «Ок. Ключи оставь на тумбочке» (кадр 3, с lip-sync).
 - **Цвет:** тёплый (0–3) → холодный (3–9) → пересвеченный (9–14) → ночь (14–18.5) → чёрный.
 - **Звук:** глухой мир после чипа, музыка только в кадрах 7–10 с резким обрывом, всхлип на чёрном.
