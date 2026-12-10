@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | 1 | 0:00–0:01.5 | 1.5 с | через её плечо | Он в дверях с сумкой: «Я ухожу» |
 | 2 | 0:01.5–0:03 | 1.5 с | крупный, профиль | Она касается чипа, янтарный → голубой, лицо разглаживается |
-| 3 | 0:03–0:05 | 2.0 с | крупный, анфас | «Ок. Ключи оставь на тумбочке» |
+| 3 | 0:03–0:05 | 2.0 с | средне-крупный, анфас | «Ок. Ключи оставь на тумбочке» |
 | 4 | 0:05–0:06 | 1.0 с | средне-крупный | Его шок |
 | 5 | 0:06–0:07 | 1.0 с | деталь | Ключи на тумбочке, дверь закрывается |
 | 6 | 0:07–0:09 | 2.0 с | средний, сбоку | Она моет чашку, сухие глаза |
@@ -62,6 +62,8 @@ The chip looks like a real small medical implant: matte metal set flush into the
 
 **Постоянство деталей.** Мелочи, которые сразу бросаются в глаза, не должны меняться между кадрами:
 - **Ногти:** длинные, миндалевидные, молочно-белые, как в кадре 2. Одинаковые во всех кадрах.
+- **Лицо:** строго по видео-референсу, ничего не менять. **Зубы:** ровные, красивые, естественно белые.
+- **Серьги:** те же маленькие серьги, что в кадре 2.
 - **Чип:** точно такой, как в кадре 2. Маленький серебристый диск на левом виске с кольцевым светодиодом, того же размера, формы и на том же месте.
 - **Одежда дома:** та же шёлковая блуза цвета слоновой кости (кадры 2, 3, 6, 11, 13). **Новая одежда только вне дома:** работа, спортзал, подруги (кадры 7–9).
 - **Он:** то же пальто, водолазка и сумка, что в кадре 1.
@@ -125,21 +127,15 @@ Her fingertip presses the chip at her temple. The amber LED ring flickers once a
 ## Акт 2 · 0:03–0:09 · «Ключи оставь на тумбочке»
 
 ### Кадр 3 · 0:03–0:05 · Её ответ
-**План:** крупный, анфас, камера чуть ниже глаз.
-**Действие:** абсолютно спокойное лицо: «Ок. Ключи оставь на тумбочке». Интонация ровная, как будто речь о продуктах.
+**План:** средне-крупный, по грудь, анфас, камера чуть ниже глаз. Камера дальше, чем в кадре 2, поэтому после него получается смена ракурса.
+**Действие:** абсолютно спокойное лицо: «Ок. Ключи оставь на тумбочке». Интонация ровная, как будто речь о продуктах. На щеках ещё следы слёз, глаза уже сухие.
 **Звук:** её голос, сухой, без эха.
+**Настройки:** Seedance 2.5 · omni_reference · 4 с · 1080p · 9:16 · со звуком · video_references: `face_reference.mp4` + кадр 2
 
-**Image prompt**
+**Промпт (Seedance 2.5)**
 ```
-Vertical 9:16 cinematic close-up, frontal. The woman from the face reference, long light blonde hair falling well past her shoulders, tucked behind her left ear on one side, elegant ivory silk blouse. Her face is completely calm and emotionless, dry eyes, relaxed brow, looking straight at someone just off camera. A small round matte-silver chip at her left temple glows cold pale blue. Cool desaturated grey-blue light, apartment hallway softly out of focus behind her. 35mm film look, photorealistic.
+Vertical 9:16 cinematic medium close-up, framed from mid-chest up, the camera noticeably further back than in the second reference video and facing her from the front, slightly below eye level: a clear change of camera angle. The woman from the first reference video: keep her face and identity exactly as in it, do not change any of her facial features. She is the same woman, in the same place and moment as in the second reference video: the same evening apartment hallway with the dark wood door frame softly blurred behind her, the same lighting, the same long light blonde hair tucked behind her left ear, the same elegant ivory silk blouse, the same small earrings, the same long milky-white almond-shaped nails, and the exact same chip at her left temple: a small round matte-silver implant with a thin ring-shaped LED glowing cold pale blue, identical in size, shape and position to the end of the second reference video. Faint traces of tears are still on her cheeks, but her eyes are now completely dry and calm. Her arms hang relaxed at her sides. She looks straight at someone just off camera and says in Russian, in a flat, polite, perfectly even voice, as if talking about groceries: «Ок. Ключи оставь на тумбочке.» When she speaks, her teeth are straight, even and naturally white, beautiful and perfectly aligned. No emotion, barely any blinking, her face perfectly still. Static camera. Sound: her voice only, dry quiet room tone, no music. Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores and fine facial hair, no beauty filter, no retouching, no plastic or waxy skin. Realistic eyes with natural moisture, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
 ```
-
-**Motion prompt**
-```
-She says a short sentence in a flat, polite, perfectly even voice, as if talking about groceries. No emotion, barely any blinking. Static camera.
-```
-
-> Здесь нужна синхронизация губ: сгенерируйте кадр с говорящей героиней и подложите русскую реплику через lip-sync или модель с генерацией речи.
 
 ### Кадр 4 · 0:05–0:06 · Его шок
 **План:** средне-крупный, он в дверном проёме.
