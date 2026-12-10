@@ -209,6 +209,14 @@ She calmly and precisely rinses the cup, turns it once under the water and place
 
 ---
 
+### Кадр 6 (выбранный вариант)
+**Настройки:** Seedance 2.5 · omni_reference · 4 с · 1080p · 9:16 · со звуком · video_references: `face_reference.mp4` + продолжение кадра 2
+
+**Промпт (Seedance 2.5)**
+```
+Vertical 9:16 cinematic medium shot from her left side, the same evening a few minutes later. The woman from the first reference video: keep her face and identity exactly as in it, do not change any of her facial features. Everything else exactly as in the second reference video: the same long light blonde hair tucked behind her left ear, the same elegant ivory silk blouse, the same gold earring with a small round pendant, the same long milky-white almond-shaped nails, and the exact same chip at her left temple, glowing cold pale blue, identical in size, shape and position. She stands alone at the sink of a stylish minimalist modern kitchen in the same apartment, lit by cool white under-cabinet lights, a dark evening window behind. Under running water she calmly and precisely rinses a single white ceramic coffee cup with both hands, turns it once, and places it upside down on the drying rack. Her cheeks are dry, no tears, her expression perfectly calm, neutral and still. Slow subtle push-in toward her face. Sound: running water, the soft clink of the cup on the rack, muffled quiet room tone. No dialogue, no music. Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores, no beauty filter, no retouching, no plastic or waxy skin, realistic hands with five natural fingers each, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
+```
+
 ## Акт 3 · 0:09–0:14 · Идеальный день
 
 Монтаж быстрый, свет яркий и чуть пересвеченный, как в рекламе. Картинка слишком идеальная, чтобы быть настоящей. Чип весь день голубой.
