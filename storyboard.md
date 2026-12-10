@@ -278,6 +278,16 @@ The phone screen lights up with the notification banner. After a beat, a woman's
 
 ---
 
+### Кадры 7–10 одной генерацией (выбранный вариант)
+Одна генерация на 6 секунд со склейками. Склейки на 1.42 с, 3.42 с и 4.83 с: офис 1.4 с · спортзал 2.0 с · кафе 1.4 с · телефон 1.2 с. Текст уведомления накладывается при монтаже поверх плашки на экране.
+
+**Настройки:** Seedance 2.5 · omni_reference · 6 с · 1080p · 9:16 · со звуком · video_references: `face_reference.mp4` + продолжение кадра 2
+
+**Промпт (Seedance 2.5)**
+```
+Four short shots joined by hard cuts, vertical 9:16, one bright 'perfect day' montage on the next day. The woman from the first reference video in every shot: keep her face and identity exactly as in it, do not change any of her facial features. In every shot she has the same long light blonde hair, the same gold earring with a small round pendant, the same long milky-white almond-shaped nails, and the exact same chip at her left temple as in the second reference video, glowing cold pale blue, identical in size, shape and position. She has a beautiful slim, toned hourglass figure: a narrow waist and full, rounded hips and glutes. Her expression is pleasant and composed, but strangely flat. Shot 1, about 1.5 seconds: a sunlit glass office in the daytime. Wearing a tailored black blazer cinched at the waist over a white silk top and high-waisted black trousers, hair loose, she confidently presents to colleagues, gesturing at a screen; the colleagues nod and smile. Smooth sideways dolly. Shot 2, about 1.5 seconds: a bright modern gym with floor-to-ceiling windows. Wearing a fitted black designer sports set, a cropped top and high-waisted leggings, hair in a sleek high ponytail, she runs on a treadmill at a steady, effortless pace, seen from the side. Shot 3, about 1.5 seconds: a sunny cafe terrace in golden afternoon light. Wearing an elegant fitted black satin slip dress and a thin gold necklace, hair loose, she laughs with two girlfriends over drinks, head tilted back. Shot 4, about 1.5 seconds: close-up insert of a smartphone lying face up on the same cafe table next to a glass of iced coffee. Its lock screen lights up with a single small system notification banner with a tiny round chip icon; the banner text area is blank. Her fingertip with a long milky-white almond-shaped nail casually swipes it away. Bright high-key light, slightly overexposed, polished commercial look. Sound: light ambient sound of each place, no dialogue, no music. Ultra-realistic live-action footage, shot on ARRI Alexa. Natural skin texture with visible pores, no beauty filter, no retouching, no plastic or waxy skin, realistic hands with five natural fingers each, natural micro-expressions, subtle film grain, true-to-life colors.
+```
+
 ## Акт 4 · 0:14–0:20 · 03:00
 
 Музыка обрывается на склейке 0:14. Дальше тишина.
