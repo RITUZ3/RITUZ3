@@ -5,6 +5,7 @@
 
 ## Главное
 
+- **Референс лица:** `face_reference_v2.mp4`, 15 с, 1080p, 30 к/с. Сделан из присланного видео 09.12.2026 (4K, 50 к/с, HEVC). Загружен в Higgsfield, media_id `b9197fd5-5a7a-4169-8644-0b0611a17170`. В видео она в кремовом топе и с маленькими золотыми серьгами: это совпадает с образом в промптах.
 - **Ни одной реплики.** Всё рассказывают два сообщения на экране телефона, дождь и взгляд. Не нужен липсинк, и ролик понятен без звука.
 - **Телефонные сообщения** вклеиваются при монтаже той же плашкой, что SMS в «Чипе»: отправитель «Любимый ❤», круглый аватар «Л». Модель пишет буквы кашей, поэтому в промптах экран всегда пустой.
 - **Чипа нет.** Это не мир «Чипа». В каждом промпте с ней стоит `Nothing on her temples: no implant, no device.` Кадры из «Чипа» как референсы не прикладывать, иначе чип вернётся.
@@ -41,7 +42,7 @@
 
 ## Постоянство деталей
 
-- **Она:** лицо строго по `face_reference.mp4`. Длинные светлые волосы, распущены. Пальто цвета кэмел поверх кремовой вязаной водолазки. Те же маленькие золотые серьги с круглой подвеской, что в «Чипе». Длинные молочно-белые миндалевидные ногти. Тушь чуть размазана под глазами во всех кадрах.
+- **Она:** лицо строго по `face_reference_v2.mp4`. Длинные светлые волосы, распущены. Пальто цвета кэмел поверх кремовой вязаной водолазки. Те же маленькие золотые серьги с круглой подвеской, что в «Чипе». Длинные молочно-белые миндалевидные ногти. Тушь чуть размазана под глазами во всех кадрах.
 - **Он:** лицо по готовому кадру 1 из «Чипа» (`image_references`). Тёмные короткие волосы, лёгкая щетина, то же пальто цвета графит поверх чёрной водолазки. Так зрители «Чипа» его узнают.
 - **Её машина:** светло-серый компактный кроссовер, тёмный салон.
 - **Его машина:** чёрный седан, стоит справа от неё, обе носом к дому.
@@ -75,7 +76,7 @@ Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natura
 
 ### Генерация 1 · кадры 1 и 4 · она через лобовое стекло
 
-**Настройки:** omni_reference · 4 с · video_references: `face_reference.mp4`
+**Настройки:** omni_reference · 4 с · video_references: `face_reference_v2.mp4`
 
 ```
 Vertical 9:16 cinematic shot, night, steady rain. The camera is outside the car, mounted on the hood, looking in through the rain-covered windshield at the driver's seat of a light grey compact crossover with a dark interior, parked in a quiet residential courtyard; the engine is off, the wipers are still, raindrops slowly run down the glass. The woman from the reference video: keep her face and identity exactly as in it, do not change any of her facial features. Long light blonde hair worn loose, falling well past her shoulders. A camel wool coat over a cream knit turtleneck, small gold earrings with a round pendant, long milky-white almond-shaped nails. Her mascara is slightly smudged under her eyes, as if she cried earlier. Nothing on her temples: no implant, no device. She sits alone in the driver's seat on the right side of the frame, her face lit only by the cold white glow of the smartphone in her hands. She types a short message with her thumbs and presses send. Then she lowers the phone to her lap, leans her head back against the headrest, closes her eyes and lets out a long, slow exhale of relief. On the left side of the frame, through the front passenger-side window behind the empty passenger seat, a black sedan is parked right next to her car, soft and out of focus, with a faint cold glow of a phone screen inside it: a subtle background detail. No logos or badges on any car. Static camera with subtle breathing. Cold blue night tones, warm orange street-lamp bokeh through the wet glass. Sound: muffled rain drumming on the car roof, a soft message-sent whoosh. No music, no dialogue. Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores and fine facial hair, no beauty filter, no retouching, no plastic or waxy skin. Realistic eyes with natural moisture, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
@@ -124,7 +125,7 @@ Raindrops slowly run down the windshield and new drops land on the glass; the bu
 
 ### Генерация 5 · кадр 8 · он в соседней машине
 
-**Настройки:** omni_reference · 4 с · video_references: `face_reference.mp4` + генерация 1 · image_references: кадр 1 из «Чипа» (его лицо)
+**Настройки:** omni_reference · 4 с · video_references: `face_reference_v2.mp4` + генерация 1 · image_references: кадр 1 из «Чипа» (его лицо)
 
 ```
 Vertical 9:16 cinematic shot, night, steady rain. Inside the light grey crossover from the second reference video, the camera sits in the back seat behind the driver and looks over the shoulder of the woman from the first reference video toward the front passenger-side window. Keep her identity exactly as in the first reference video. In the soft out-of-focus foreground: the back of her head, her long light blonde hair, the edge of her camel coat collar and the line of her cheek. Through the rain-streaked passenger-side window, about two meters away, a black sedan with no logos is parked right next to her car, nose toward the same building. In its driver's seat sits the man from the reference image: keep his face exactly as in it, short dark hair, light stubble, a tailored charcoal wool coat over a black turtleneck. His face is lit only by the cold glow of the phone in his hands; he stares at it. Slowly he turns his head toward her, and their eyes meet through the two wet windows. Neither of them moves. A long, still beat. Focus slowly racks from the raindrops on her window to his face. Static camera. Sound: rain on the roof, nothing else. No music, no dialogue. Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores, no beauty filter, no retouching, no plastic or waxy skin, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
