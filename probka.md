@@ -1,0 +1,170 @@
+# «В пробке» — раскадровка (17 секунд)
+
+**Формат:** вертикальный 9:16, 24 к/с, 9 кадров, без диалогов.
+**Логлайн:** она пишет ему «я в пробке» из машины у своего дома. Он отвечает то же самое. Из машины рядом.
+
+## Главное
+
+- **Ни одной реплики.** Всё рассказывают два сообщения на экране телефона, дождь и взгляд. Не нужен липсинк, и ролик понятен без звука.
+- **Телефонные сообщения** вклеиваются при монтаже той же плашкой, что SMS в «Чипе»: отправитель «Любимый ❤», круглый аватар «Л». Модель пишет буквы кашей, поэтому в промптах экран всегда пустой.
+- **Чипа нет.** Это не мир «Чипа». В каждом промпте с ней стоит `Nothing on her temples: no implant, no device.` Кадры из «Чипа» как референсы не прикладывать, иначе чип вернётся.
+- **Петля:** дождь звучит без перерыва, поэтому конец (чёрный экран под дождь) без шва переходит в начало (её лицо под дождь).
+
+## Сцены по секундам
+
+**Кадр 1 · 0:00–0:01.2 · Лицо.** Камера снаружи, на капоте, смотрит на неё сквозь мокрое лобовое стекло. Её лицо в холодном свете телефона, тушь чуть размазана. Она набирает сообщение.
+
+**Кадр 2 · 0:01.2–0:02.8 · Отправлено.** Крупно: телефон в её руках, палец нажимает «отправить».
+На экране (при монтаже): «в пробке. буду через час», чат «Любимый ❤».
+
+**Кадр 3 · 0:02.8–0:04.6 · Дом.** Изнутри машины, сквозь лобовое стекло в каплях: их дом. Все окна тёплые, светятся. Одно окно на третьем этаже тёмное.
+
+**Кадр 4 · 0:04.6–0:06.4 · Выдох.** Снова через лобовое стекло. Она опускает телефон, откидывает голову на подголовник, закрывает глаза. Долгий выдох: целый час тишины.
+
+**Кадр 5 · 0:06.4–0:07.4 · Вибрация.** Тот же план. Телефон на коленях вибрирует и загорается. Она открывает глаза и смотрит вниз.
+
+**Кадр 6 · 0:07.4–0:09.2 · Ответ.** Крупно: телефон у неё на коленях, на экране плашка.
+На экране (при монтаже): «Любимый ❤: я тоже в пробке. буду поздно». Держать не меньше 1.7 секунды.
+
+**Кадр 7 · 0:09.2–0:10.8 · Поворот.** Тот же план, что в кадрах 4–5. Она поднимает глаза на тёмное окно, потом медленно поворачивает голову вправо, к пассажирскому окну.
+
+**Кадр 8 · 0:10.8–0:13.8 · Он.** С заднего сиденья через её плечо: на переднем плане размыты её светлые волосы. Сквозь мокрое пассажирское окно видна соседняя машина, в двух метрах. За рулём он, лицо в свете телефона. Он медленно поворачивает голову. Их взгляды встречаются сквозь два мокрых стекла. Никто не двигается.
+
+**Кадр 9 · 0:13.8–0:16.8 · Двор.** Камера медленно поднимается от крыш машин до второго этажа. Внизу две машины рядом, в каждой слабо светится экран. Над ними фасад с тёплыми окнами, и посередине одно тёмное — их. Никто не выходит.
+
+**0:16.8–0:17.2 · Чёрный.** Дождь продолжается, ролик начинается снова.
+
+## Детали для второго просмотра
+
+1. **С первой секунды он рядом.** В кадрах 1, 4, 5 и 7 слева, за пустым пассажирским сиденьем, сквозь боковое окно видна размытая чёрная машина, а в ней слабое холодное свечение телефона. При первом просмотре этого никто не замечает.
+2. **Окно тёмное уже в кадре 3,** до его ответа: дома никого нет.
+
+## Постоянство деталей
+
+- **Она:** лицо строго по `face_reference.mp4`. Длинные светлые волосы, распущены. Пальто цвета кэмел поверх кремовой вязаной водолазки. Те же маленькие золотые серьги с круглой подвеской, что в «Чипе». Длинные молочно-белые миндалевидные ногти. Тушь чуть размазана под глазами во всех кадрах.
+- **Он:** лицо по готовому кадру 1 из «Чипа» (`image_references`). Тёмные короткие волосы, лёгкая щетина, то же пальто цвета графит поверх чёрной водолазки. Так зрители «Чипа» его узнают.
+- **Её машина:** светло-серый компактный кроссовер, тёмный салон.
+- **Его машина:** чёрный седан, стоит справа от неё, обе носом к дому.
+- **Логотипов и значков на машинах нет.** Если модель их нарисует, размыть при монтаже.
+- **Дом:** современная девятиэтажка, тёплые окна, одно тёмное окно с маленьким балконом на третьем этаже. Один и тот же дом в кадрах 3 и 9.
+- **Двигатель выключен, дворники стоят,** по стёклам стекают капли.
+
+## Цвет
+
+Холодная синяя ночь. Тёплые оранжевые фонари размыты в каплях на стекле. На лицах только холодный белый свет телефона. Тёплые окна соседей против одного тёмного окна.
+
+## Звук
+
+- **Весь ролик:** дождь. В машине глухой, по крыше. В кадре 9 открытый, с далёким гулом города.
+- **0:02.4:** тихий звук отправки сообщения.
+- **0:06.4:** короткая двойная вибрация.
+- **0:10.8, когда она видит его:** вступает тихая грустная мелодия на пианино. Через Higgsfield из каталога Epidemic Sound, запрос вроде «melancholic sparse piano, slow». Держится до конца кадра 9 и обрывается на чёрном. Дождь остаётся.
+- **Громкость:** −14 LUFS, как в «Чипе».
+- **По желанию:** при публикации добавить из библиотеки Instagram популярный грустный трек на низкой громкости. Ролик попадёт на страницу трека, а «что за трек?» — это новые комментарии.
+
+---
+
+## Генерация
+
+6 генераций по 4 секунды и одна картинка. Общие настройки: Seedance 2.5, 9:16, 1080p, со звуком.
+
+**Блок реализма** стоит в конце каждого промпта (тот же, что в «Чипе»):
+```
+Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores and fine facial hair, no beauty filter, no retouching, no plastic or waxy skin. Realistic eyes with natural moisture, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
+```
+
+### Генерация 1 · кадры 1 и 4 · она через лобовое стекло
+
+**Настройки:** omni_reference · 4 с · video_references: `face_reference.mp4`
+
+```
+Vertical 9:16 cinematic shot, night, steady rain. The camera is outside the car, mounted on the hood, looking in through the rain-covered windshield at the driver's seat of a light grey compact crossover with a dark interior, parked in a quiet residential courtyard; the engine is off, the wipers are still, raindrops slowly run down the glass. The woman from the reference video: keep her face and identity exactly as in it, do not change any of her facial features. Long light blonde hair worn loose, falling well past her shoulders. A camel wool coat over a cream knit turtleneck, small gold earrings with a round pendant, long milky-white almond-shaped nails. Her mascara is slightly smudged under her eyes, as if she cried earlier. Nothing on her temples: no implant, no device. She sits alone in the driver's seat on the right side of the frame, her face lit only by the cold white glow of the smartphone in her hands. She types a short message with her thumbs and presses send. Then she lowers the phone to her lap, leans her head back against the headrest, closes her eyes and lets out a long, slow exhale of relief. On the left side of the frame, through the front passenger-side window behind the empty passenger seat, a black sedan is parked right next to her car, soft and out of focus, with a faint cold glow of a phone screen inside it: a subtle background detail. No logos or badges on any car. Static camera with subtle breathing. Cold blue night tones, warm orange street-lamp bokeh through the wet glass. Sound: muffled rain drumming on the car roof, a soft message-sent whoosh. No music, no dialogue. Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores and fine facial hair, no beauty filter, no retouching, no plastic or waxy skin. Realistic eyes with natural moisture, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
+```
+
+> Если соседняя машина со свечением не получится, кадр всё равно годится: слабое свечение можно добавить при монтаже.
+
+### Генерация 2 · кадры 5 и 7 · вибрация и поворот
+
+Продолжение генерации 1 без склейки: так лицо, свет и машина остаются теми же.
+
+**Настройки:** video_extension · forward · 4 с · video_references: генерация 1
+
+```
+Continue this exact shot seamlessly from its last frame, with no cut: the same camera on the hood looking in through the same rain-covered windshield, the same woman with exactly the same face, long light blonde hair, camel coat, gold earrings, long milky-white almond-shaped nails and slightly smudged mascara, nothing on her temples. The same black sedan stays softly out of focus through the passenger-side window on the left of the frame, with its faint cold glow. The phone in her lap vibrates and its screen lights up, casting cold light on her chin. She opens her eyes, looks down at the screen and reads; her face goes still. She lifts her eyes to the apartment building ahead, then slowly turns her head to her right, toward the passenger-side window and the car parked next to her, and freezes. Static camera. Sound: muffled rain on the roof, a short double phone vibration. No music, no dialogue. Ultra-realistic live-action footage, natural skin texture with visible pores, no beauty filter, no plastic or waxy skin, subtle film grain, real-world practical lighting.
+```
+
+### Генерация 3 · кадры 2 и 6 · телефон
+
+Две вставки со склейкой внутри: отправка и ответ. Экран пустой, текст вклеивается при монтаже.
+
+**Настройки:** omni_reference · 4 с · video_references: генерация 1
+
+```
+Two close-up insert shots joined by a hard cut, vertical 9:16, inside the same car as in the reference video, at night in the rain. The same woman's hands: long milky-white almond-shaped nails, the sleeves of the same camel wool coat. Shot 1, about 2 seconds: her smartphone held in both hands; the screen shows a messenger chat with a light-grey text field; her thumb taps the send button and a blank message bubble slides up. Shot 2, about 2 seconds: the phone lies face up on her lap on the camel coat, its screen dark; it vibrates and lights up with a single blank light-grey notification banner at the top. No readable text anywhere on either screen. Cold screen light, shadows of raindrops from the windshield slowly moving across her hands. Sound: muffled rain, a soft message-sent whoosh, then a short double vibration. No music, no dialogue. Ultra-realistic live-action footage, realistic hands with five natural fingers each, subtle film grain, true-to-life colors.
+```
+
+**При монтаже:**
+- кадр 2: в чате «Любимый ❤» её сообщение «в пробке. буду через час», под ним «Доставлено»;
+- кадр 6: плашка из «Чипа»: «Любимый ❤ · сейчас» и текст «я тоже в пробке. буду поздно»;
+- перспектива, свет и цвет по экрану, палец поверх плашки, цифровой наезд, чтобы текст читался.
+
+### Генерация 4 · кадр 3 · дом
+
+Сначала картинка, потом анимация. Так тёмное окно точно окажется на своём месте.
+
+**Картинка (GPT Image 2.6)**
+```
+Vertical 9:16 photorealistic night shot from the driver's seat of a parked car, looking out through a windshield covered in raindrops: the dark dashboard edge along the bottom of the frame, a quiet residential courtyard with wet asphalt and orange street lamps, and ahead a modern nine-storey apartment building. Almost every window glows warm yellow with life inside, but one window with a small balcony on the third floor is completely dark. The dark window reads clearly in the composition, slightly above the centre of the frame. Cold blue night, subtle film grain, shot on ARRI Alexa, real-world practical lighting.
+```
+
+**Анимация (Seedance 2.5 · 4 с · картинка как первый кадр)**
+```
+Raindrops slowly run down the windshield and new drops land on the glass; the building and all its windows stay exactly as they are. Static camera with subtle handheld breathing. Sound: muffled rain drumming on the car roof. No music, no dialogue.
+```
+
+### Генерация 5 · кадр 8 · он в соседней машине
+
+**Настройки:** omni_reference · 4 с · video_references: `face_reference.mp4` + генерация 1 · image_references: кадр 1 из «Чипа» (его лицо)
+
+```
+Vertical 9:16 cinematic shot, night, steady rain. Inside the light grey crossover from the second reference video, the camera sits in the back seat behind the driver and looks over the shoulder of the woman from the first reference video toward the front passenger-side window. Keep her identity exactly as in the first reference video. In the soft out-of-focus foreground: the back of her head, her long light blonde hair, the edge of her camel coat collar and the line of her cheek. Through the rain-streaked passenger-side window, about two meters away, a black sedan with no logos is parked right next to her car, nose toward the same building. In its driver's seat sits the man from the reference image: keep his face exactly as in it, short dark hair, light stubble, a tailored charcoal wool coat over a black turtleneck. His face is lit only by the cold glow of the phone in his hands; he stares at it. Slowly he turns his head toward her, and their eyes meet through the two wet windows. Neither of them moves. A long, still beat. Focus slowly racks from the raindrops on her window to his face. Static camera. Sound: rain on the roof, nothing else. No music, no dialogue. Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores, no beauty filter, no retouching, no plastic or waxy skin, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
+```
+
+> Если стекло бликует и его лица не видно, добавьте в промпт: `the window glass is clear enough to see his face`.
+
+### Генерация 6 · кадр 9 · двор сверху
+
+**Настройки:** omni_reference · 4 с · image_references: картинка дома из генерации 4 · video_references: генерация 5
+
+```
+Vertical 9:16 cinematic exterior shot, night, steady rain. A quiet residential courtyard in front of the same modern nine-storey apartment building as in the reference image. Two cars are parked side by side, noses toward the building: a light grey compact crossover on the left and a black sedan on the right, no logos or badges. In each car a single person sits in the driver's seat, seen only as a dark silhouette with a faint cold glow of a phone screen inside. The camera starts low, just above the car roofs behind them, and slowly cranes up to the height of the second floor, keeping the building in frame: the two cars with their two tiny cold glows in the lower part of the frame, and above them the facade of warm lit windows with one completely dark window with a small balcony on the third floor. Rain streaks through the orange street-lamp light, wet asphalt reflects it. Nobody gets out. Sound: open rain, a distant city hum. No music, no dialogue. Ultra-realistic live-action footage, real-world practical lighting, subtle film grain, true-to-life colors.
+```
+
+## Монтаж
+
+| Время | Кадр | Источник |
+|---|---|---|
+| 0:00.0–0:01.2 | 1 · лицо, набирает | генерация 1, начало |
+| 0:01.2–0:02.8 | 2 · «отправить» | генерация 3, вставка 1 |
+| 0:02.8–0:04.6 | 3 · дом, тёмное окно | генерация 4 |
+| 0:04.6–0:06.4 | 4 · выдох | генерация 1, конец |
+| 0:06.4–0:07.4 | 5 · вибрация, открывает глаза | генерация 2, начало |
+| 0:07.4–0:09.2 | 6 · ответ | генерация 3, вставка 2 |
+| 0:09.2–0:10.8 | 7 · смотрит на окно, поворачивается | генерация 2, конец |
+| 0:10.8–0:13.8 | 8 · он | генерация 5 |
+| 0:13.8–0:16.8 | 9 · двор | генерация 6 |
+| 0:16.8–0:17.2 | чёрный | — |
+
+**Обложка:** кадр 1, её лицо в свете телефона за мокрым стеклом.
+
+## Публикация
+
+**Подпись:** «мы оба давно в пробке.»
+**Закреплённый комментарий:** «кто тоже сидит в машине у дома?»
+Первый час отвечать на каждый комментарий, особенно на «как сделано?» и «что за трек?».
+
+## Объём
+
+- **Видео:** 6 генераций по 4 секунды. По цене «Чипа» (64 кредита за 4 с в 1080p) это около 384 кредитов без пересъёмок.
+- **Картинка:** 1 (дом), около 0.75 кредита.
+- **Звук:** дождь, отправка и вибрация из Seedance; пианино из Epidemic Sound.
