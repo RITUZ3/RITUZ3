@@ -74,6 +74,14 @@
 Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores and fine facial hair, no beauty filter, no retouching, no plastic or waxy skin. Realistic eyes with natural moisture, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
 ```
 
+### Превью первого кадра (сделано)
+
+- **Модель:** Nano Banana 2.1, 9:16, 2k. Референсы: три кадра её лица из видео (анфас, вполоборота слева и справа) и само видео `face_reference_v2.mp4`. Сходство с лицом у неё заметно лучше, чем у модели по умолчанию (Seedream 5.5): та делала губы тоньше и меняла брови.
+- **Вариант A** (job `08537ffa-43ec-4325-9376-6268b6df826a`): вполоборота, смотрит в пустоту, тушь потекла, по стеклу течёт вода.
+- **Вариант B** (job `aecd1473-0ae3-41fa-85ec-a18cf1b2b00d`): анфас через лобовое стекло, лицо в свете телефона, печатает.
+- **Стиль:** холодная клиническая драма о ближнем будущем: обесцвеченные сине-стальные и бирюзовые тона, глубокие чёрные, анаморфотные овальные блики, плёночное зерно.
+- **Дальше:** выбранный вариант идёт стартовым кадром в генерацию 1, вместе с видео лица. Так в видео сохранятся и лицо, и свет, и стиль.
+
 ### Генерация 1 · кадры 1 и 4 · она через лобовое стекло
 
 **Настройки:** omni_reference · 4 с · video_references: `face_reference_v2.mp4`
