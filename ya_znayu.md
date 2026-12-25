@@ -101,3 +101,18 @@ Kodak Vision3 500T film emulation, fine organic grain. Cool desaturated night to
 SOUND
 Quiet night room tone, distant city hum, the click of the light switch, suitcase wheels rolling across the floor, the bedroom door slamming shut with a loud sharp bang and a short echo, then dead silence. No music.
 ```
+
+## Тексты для Instagram (финал «Твой.», 22 с)
+
+**На видео**
+- 0–2 с, сверху: «он думал, она не знает.»
+- Все реплики: субтитры внизу, крупно, белым.
+- 19,5–22 с, сверху, после хлопка двери: «а ты бы молчала полгода?»
+
+**Обложка:** её спокойное лицо крупно из кадра 2–4 с, без текста или с «Я знаю.»
+
+**Подпись:** «собран с марта.»
+Хештеги (3–4, не больше): #измена #отношения #драма #короткийфильм
+
+**Закреплённый комментарий:** «правильно, что молчала полгода? или надо было уходить сразу?»
+**Через час, вторым комментарием:** «кто заметил чемодан в первой секунде?»
