@@ -65,3 +65,35 @@
 - **Голоса:** лучше живые. Записать на телефон тебя и знакомого мужчину, 7 реплик. Живой голос трогает сильнее синтезированного.
 - **Лица:** её и его эталоны уже есть с «В пробке», та же схема Seedance 2.5.
 - **Объём:** 6–7 генераций по 4–5 секунд, около 35 кредитов за каждую в 720p, плюс синхронизация губ на четыре реплики.
+
+## Промт для Muse Video 2.0 · финал «Твой.» · 19 с
+
+**Настройки:** Muse Video 2.0 · generate · 19 с · 9:16 · два фото её лица как image references.
+
+```
+Vertical 9:16, 19 seconds, cinematic night drama, ultra-realistic live-action footage. One story told in 9 shots with hard cuts. Dialogue in Russian, spoken quietly, with accurate lip-sync. No music, no subtitles, no text on screen.
+
+CHARACTERS
+WOMAN: the woman from the reference photos. Keep her face exactly as in the photos: slim face, straight nose, even teeth. Long light blonde hair, loose. An elegant champagne silk pajama set: long-sleeve shirt with contrast piping and long trousers. Calm, dry-eyed, composed.
+MAN: about 32, handsome, short dark hair, light stubble, dark eyes, black t-shirt and grey sweatpants. Guilty, tired.
+
+LOCATION
+A modern bedroom at night, lit only by cold blue moonlight from a large window. The bedroom door is open to a dark hallway that ends at the front door. A packed suitcase stands by the front door from the very first shot, barely visible as a silhouette in the dark.
+
+SHOTS
+0-2 s: Medium shot from behind the man. He sits on the edge of the bed with his back to the camera, head lowered. Through the open door, the faint silhouette of the suitcase in the dark hallway. Without turning around he says quietly: «Я тебе изменил.»
+2-4 s: Close-up: the woman lies on her side on the pillow, eyes open, completely calm, no tears. She says softly: «Я знаю.»
+4-6.5 s: Medium close-up: the man slowly turns his head over his shoulder toward her, stunned. He says: «…Давно?»
+6.5-8 s: Close-up on the woman, the same calm. She says: «С марта.»
+8-10 s: Close-up on the man, his voice breaking: «И молчала? Полгода?»
+10-13 s: Wide shot: she gets up, walks past him without looking at him, into the hallway, and flips the light switch. Walking away with her back to him, she says: «Ждала, когда скажешь сам.»
+13-15 s: The hallway light comes on, warm and harsh: a packed suitcase stands by the front door. She grabs it and rolls it across the floor to him; it stops at his feet. She says calmly: «Твой. Собран с марта.»
+15-17 s: Close-up: the man looks down at the suitcase at his feet, speechless.
+17-19 s: She walks back into the bedroom and closes the door behind her. The man stands alone in the bright hallway with the suitcase. Hold.
+
+SOUND
+Quiet night room tone, distant city hum, the click of the light switch, suitcase wheels rolling across the floor, the bedroom door closing softly. No music.
+
+STYLE
+Shot on ARRI Alexa, 35mm and 50mm lenses, shallow depth of field. Cold blue night against warm hallway light. Natural skin texture with visible pores, no beauty filter, no plastic or waxy skin, natural micro-expressions, subtle film grain, true-to-life colors.
+```
