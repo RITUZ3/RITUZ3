@@ -66,12 +66,12 @@
 - **Лица:** её и его эталоны уже есть с «В пробке», та же схема Seedance 2.5.
 - **Объём:** 6–7 генераций по 4–5 секунд, около 35 кредитов за каждую в 720p, плюс синхронизация губ на четыре реплики.
 
-## Промт для Muse Video 2.0 · финал «Твой.» · 19 с · максимальный реализм
+## Промт для Muse Video 2.0 · финал «Твой.» · 22 с · максимальный реализм, дверь захлопывается
 
-**Настройки:** Muse Video 2.0 · generate · 19 с · 9:16 · два фото её лица как image references.
+**Настройки:** Muse Video 2.0 · generate · 22 с · 9:16 · два фото её лица как image references.
 
 ```
-A scene from a European arthouse drama film, not an advertisement, not a photoshoot, not CGI. Vertical 9:16, 19 seconds, ultra-realistic live-action footage with real actors. One story told in 9 shots with hard cuts. Dialogue in Russian, spoken quietly and naturally, with accurate lip-sync. No music, no subtitles, no text on screen.
+A scene from a European arthouse drama film, not an advertisement, not a photoshoot, not CGI. Vertical 9:16, 22 seconds, ultra-realistic live-action footage with real actors. One story told in 10 shots with hard cuts. Dialogue in Russian, spoken quietly and naturally, with accurate lip-sync. No music, no subtitles, no text on screen.
 
 CHARACTERS
 WOMAN: the woman from the reference photos. Keep her face exactly as in the photos: slim face, straight nose, even teeth. Long light blonde hair, loose and slightly messy from lying in bed. An elegant champagne silk pajama set, slightly creased: long-sleeve shirt with contrast piping and long trousers. Calm, dry-eyed, composed; restrained, naturalistic acting.
@@ -87,9 +87,10 @@ SHOTS
 6.5-8 s: Close-up on the woman, the same calm. She says: «С марта.»
 8-10 s: Close-up on the man, his voice breaking: «И молчала? Полгода?»
 10-13 s: Wide shot: she gets up, walks past him without looking at him, into the hallway, and flips the light switch. Walking away with her back to him, she says: «Ждала, когда скажешь сам.»
-13-15 s: The hallway ceiling light comes on, warm and harsh: a packed suitcase stands by the front door. She grabs it and rolls it across the floor to him; it stops at his feet. She says calmly: «Твой. Собран с марта.»
-15-17 s: Close-up: the man looks down at the suitcase at his feet, speechless.
-17-19 s: She walks back into the bedroom and closes the door behind her. The man stands alone in the bright hallway with the suitcase. Hold.
+13-15.5 s: The hallway ceiling light comes on, warm and harsh: a packed suitcase stands by the front door. She grabs it and rolls it across the floor to him; it stops at his feet. She says calmly: «Твой. Собран с марта.»
+15.5-17.5 s: Close-up: the man looks down at the suitcase at his feet, speechless.
+17.5-19.5 s: Medium shot from the hallway: she walks back into the bedroom without looking at him and slams the door shut hard behind her. The door bangs loudly, the door frame shudders, the hallway lamp sways slightly.
+19.5-22 s: The man stands alone in the bright hallway next to the suitcase. He flinches at the slam, then freezes. Silence. Hold on him.
 
 CAMERA AND LIGHT
 Shot on ARRI Alexa Mini LF, spherical 35mm and 50mm prime lenses at T2, shallow depth of field, subtle natural handheld breathing, 24 fps with natural motion blur. Motivated practical light only: moonlight from the window, then the warm tungsten hallway lamp. Deep blacks and real shadows, soft halation around the lamp, gentle lens vignette.
@@ -98,5 +99,5 @@ LOOK
 Kodak Vision3 500T film emulation, fine organic grain. Cool desaturated night tones against warm tungsten hallway light, true-to-life colors. Natural skin texture with visible pores, fine baby hairs, slight under-eye shadows, no makeup look, no beauty filter, no plastic or waxy skin, no airbrushing. Natural micro-expressions and real breathing. Hands with five natural fingers. No CGI look, no AI artifacts, no over-sharpening, no glossy commercial look, no oversaturated colors.
 
 SOUND
-Quiet night room tone, distant city hum, the click of the light switch, suitcase wheels rolling across the floor, the bedroom door closing softly. No music.
+Quiet night room tone, distant city hum, the click of the light switch, suitcase wheels rolling across the floor, the bedroom door slamming shut with a loud sharp bang and a short echo, then dead silence. No music.
 ```
