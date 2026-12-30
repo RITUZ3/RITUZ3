@@ -102,3 +102,49 @@ Vertical 9:16, a single continuous locked-off static shot that starts exactly on
 - **Главное отличие:** у Muse нельзя задать стартовый кадр. Поэтому все три дубля делаем одной генерацией на 11–12 с. Камера стоит неподвижно; после каждого нажатия на браслет склейка возвращает в тот же кадр и те же позы. Мелкие расхождения прячет рябь перемотки. Плюс в том, что внутри одной генерации лица, одежда и свет совпадают сами.
 - **Что ещё не проверено:** насколько точно Muse держит лицо и как он говорит по-русски. Сначала делаем один тест.
 - **Аватары:** через Muse Image 2.0. Картинка 2K стоит 0.25 кредита.
+
+## Версия 2: Seedance 2.6, одна генерация по раскадровке (15 с)
+
+**Почему переделываем:** в версии на Muse было непонятно, кто говорит. Оба персонажа стояли в профиль в одном общем плане. Теперь у каждой реплики свой крупный план говорящего. Перемотку делаю в монтаже: те же кадры идут назад в 3–4 раза быстрее, с VHS-полосами, «◀◀» и обратным звуком. Демо: `rewind_demo.mp4`.
+
+**Запуск:** на сайте Higgsfield, бесплатными генерациями пользователя. Через клиент Claude бесплатные генерации недоступны, а на кредиты это стоит 105.
+
+**Настройки:** Seedance 2.6, режим с референсами, 15 с, 9:16, со звуком.
+
+**Референсы, по порядку:**
+1. Видео: `face_reference.mp4`, лицо героини.
+2. Фото 1: аватар парня №4, `b481e752-42c4-48d9-aabd-77fc184e3935`.
+3. Фото 2: кухня №3, `ea5d498a-7092-487b-8b42-004bf9463eb7`.
+
+| # | Время | План | Кто говорит / что происходит |
+|---|---|---|---|
+| 1 | 0–2 | Её крупный план через его плечо, 85 мм | **Она:** «Лучше бы я тебя вообще не встречала!» |
+| 2 | 2–3 | Его крупный план через её плечо | **Он** молча вздрагивает, ему больно |
+| 3 | 3–4 | Макро: браслет | Нажатие, вспышка, кольцо света крутится назад |
+| 4 | 4–5.5 | Тот же кадр, что 1 | **Она:** «Ты всегда…» и обрывает себя |
+| 5 | 5.5–7.5 | Тот же кадр, что 1 | Она молчит, выдыхает, тихо: «Прости» |
+| 6 | 7.5–8.5 | Крупно руки | Она берёт его за руку |
+| 7 | 8.5–11 | Его крупный план через её плечо | **Он:** «Я ухожу. Я давно решил» |
+| 8 | 11–12.5 | Макро: браслет | Она лихорадочно жмёт, экран мигает красным |
+| 9 | 12.5–15 | Общий план кухни, 35 мм | Он отпускает её руку и уходит в тёмный коридор, она остаётся одна |
+
+**Монтаж (~17 с):**
+- кадры 1, 2, 3, затим **перемотка**: кадры 2 и 1 идут назад;
+- кадр 4, повтор кадра 3, затем **перемотка**: кадр 4 идёт назад;
+- кадры 5, 6, 7;
+- кадр 8 с текстом «Отмена невозможна. Решение принято 2 года назад»;
+- кадр 9, чёрный экран, хлопок двери, зацикливание.
+
+```
+Vertical 9:16 cinematic drama, nine shots joined by hard cuts, 15 seconds in total: one late-night argument in the kitchen from the second reference image. Copy the kitchen exactly: the white marble island, graphite cabinets, oak shelves, two low brass pendant lamps, the floor-to-ceiling window with blurred city lights, the dark doorway on the right. The woman from the reference video: keep her face and identity exactly as in it, do not change any of her facial features. Long light blonde hair worn loose, tucked behind her left ear on one side, gold earrings with a small round pendant, long milky-white almond-shaped nails, a fitted cream ribbed-knit long-sleeve top with the sleeves pushed up, high-waisted cream lounge trousers, a beautiful slim hourglass figure; on her left wrist a slim matte-black bracelet with a small glass display. The man from the first reference image: keep his face exactly as in it, short dark hair, stubble, a dark charcoal henley with the sleeves pushed up; ignore the grey backdrop and the panel layout of that image. They stand facing each other at arm's length in front of the island, under the pendant lamps.
+Shot 1, 0-2 s: a static close-up of HER over his blurred shoulder, 85mm. From the very first frame she is already shouting at him in Russian, tears in her eyes, her voice breaking: «Лучше бы я тебя вообще не встречала!» Only she speaks.
+Shot 2, 2-3 s: a reverse close-up of HIM over her blurred shoulder. He flinches as if slapped, his eyes hurt. He says nothing.
+Shot 3, 3-4 s: an extreme macro close-up of her left wrist: her index finger presses the bracelet; the display flashes white and a thin ring of light spins backwards around its edge. No text, no numbers.
+Shot 4, 4-5.5 s: exactly the same close-up of her as the first frame of shot 1, the same position and the same expression, as if time had been rewound. She starts sharply in Russian: «Ты всегда…», stops herself mid-word and presses her lips together.
+Shot 5, 5.5-7.5 s: exactly the same close-up of her again, as if rewound once more. This time she says nothing at first: she exhales, her face softens, a tear runs down her cheek, and she quietly says in Russian: «Прости.»
+Shot 6, 7.5-8.5 s: a close-up insert of their hands: her hand with milky-white nails and the black bracelet gently takes his hand.
+Shot 7, 8.5-11 s: a close-up of HIM over her blurred shoulder. He looks at her calmly and gently, almost with pity, and says softly in Russian: «Я ухожу. Я давно решил.» Only he speaks.
+Shot 8, 11-12.5 s: an extreme macro close-up of the bracelet: her trembling finger jabs it again and again; the display flickers and glitches red. No text, no numbers.
+Shot 9, 12.5-15 s: a wide static shot of the whole kitchen from the corner, 35mm: he gently frees his hand, turns and walks out through the dark doorway on the right; she stays alone under the lamps, frozen.
+Camera: a tripod for the close-ups, with an identical framing in shots 1, 4 and 5; an 85mm lens for the close-ups, a 100mm macro for the inserts, a 35mm lens for the wide shot. Shallow depth of field, ARRI Alexa feature-film look, fine film grain, slight halation around the lamps, muted natural colours. Light: warm tungsten from the pendant lamps on their faces, a cool blue city rim light from the window. Ultra-realistic: visible skin pores, real tears, natural micro-expressions, realistic hands with five natural fingers, real weight in every movement. When she speaks, her teeth are straight, even and naturally white. Sound: only their voices, a quiet kitchen room tone with a fridge hum and distant city traffic, the soft clicks of the bracelet, a dry electronic error buzz, his footsteps, a door closing. No music, no subtitles, no text on screen.
+```
