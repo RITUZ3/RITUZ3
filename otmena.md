@@ -1,0 +1,48 @@
+# «Отмена»: раскадровка и промпты
+
+Короткий рилс в духе антиутопии про технологии.
+
+**Персонажи:** героиня и герой по вашим фото. Заранее сделаем им аватары (character sheet: анфас, профиль, 3/4, в полный рост), и аватары пойдут референсами в каждую генерацию. До этого промпты ниже считаются черновиком.
+
+**Правило мира:** браслет на запястье отматывает последние 10 секунд. Отмен всего три.
+**Поворот:** третья отмена не срабатывает. Его решение принято давно, и десятью секундами его не отменить.
+**Закреп-вопрос:** «Какие 10 секунд своей жизни вы бы отменили?»
+
+## Итоговый ролик: ~14 с
+
+| Время | Что на экране | Откуда |
+|---|---|---|
+| 0.0–2.4 | **Дубль 1.** Кухня, ночь. Она кричит: «Лучше бы я тебя вообще не встречала!» Он вздрагивает, ему больно | Генерация 1, кадр 1 |
+| 2.4–3.0 | Крупно: её палец жмёт браслет. На экране браслета «↺ −10 сек · осталось 2» | Генерация 1, кадр 2 + текст в монтаже |
+| 3.0–3.6 | **Перемотка:** дубль 1 идёт назад в 4 раза быстрее, рябь, звук перемотки плёнки | Монтаж (бесплатно) |
+| 3.6–5.0 | **Дубль 2.** Тот же кадр. «Ты всегда…» Она обрывает себя и снова жмёт браслет | Генерация 1, кадр 3 |
+| 5.0–5.4 | Браслет «осталось 1» + перемотка | Монтаж |
+| 5.4–10.5 | **Дубль 3.** Она молчит, берёт его за руку: «Прости». Он спокойно: «Я ухожу. Я давно решил». Она в панике жмёт браслет | Генерация 2 |
+| 10.5–12.5 | Браслет: сбой, красным «Отмена невозможна. Решение принято 2 года назад» | Монтаж (кадр 2 повторно + текст) |
+| 12.5–14.0 | Чёрный экран, за кадром хлопает входная дверь. Ролик зацикливается на первый крик | Монтаж |
+
+**Генерируется только 11 с:** 6 с + 5 с. Перемотку, экран браслета, звук перемотки (Epidemic Sound, без генерации) и чёрный экран делаю в монтаже.
+
+**Важно для перемотки:** камера во всех дублях стоит неподвижно на штативе. Генерация 2 начинается с первого кадра генерации 1 (`start_image`), поэтому после перемотки сцена встаёт ровно в ту же точку.
+
+## Генерация 1: дубли 1 и 2 (6 с)
+
+- **Модель:** Seedance 2.6, режим omni_reference, 6 с, 720p, 9:16, со звуком. 42 кредита (Flash-версия 9 кредитов).
+- **Референсы (image_references):**
+  1. аватар героини;
+  2. аватар героя.
+
+```
+Three shots joined by hard cuts, vertical 9:16, one tense late-evening argument in a stylish minimalist modern kitchen: warm low pendant lights over a white marble island, a dark window with softly blurred city lights behind. The woman from the first reference image: keep her face and identity exactly as in it, do not change any of her facial features. Long light blonde hair worn loose, tucked behind her left ear on one side, a gold earring with a small round pendant, long milky-white almond-shaped nails. She wears a fitted cream ribbed-knit long-sleeve top with the sleeves pushed up to the elbows and high-waisted cream wide-leg lounge trousers; a beautiful slim, toned hourglass figure with a narrow waist and full, rounded hips. On her left wrist, a slim matte-black smart bracelet with a small curved glass display; the display is blank and glows soft white, with no text and no numbers. The man from the second reference image: keep his face exactly as in it, short dark hair, light stubble, a dark charcoal henley shirt. Shot 1, about 2.5 seconds: a locked-off static medium two-shot from a 45-degree angle at chest height, framed from the waist up. She stands on the left in three-quarter view and he stands on the right in three-quarter view, facing each other about an arm's length apart beside the island, both faces clearly visible. Her eyes are wet with anger; she shouts at him in Russian, her voice breaking: «Лучше бы я тебя вообще не встречала!» He flinches as if slapped, his face full of hurt. Shot 2, about 1.5 seconds: a close-up insert of her left wrist: her index finger with a long milky-white almond-shaped nail presses the small display of the black bracelet, and the display flashes bright white. Shot 3, about 2 seconds: exactly the same locked-off two-shot as the very beginning of shot 1, with the same positions, poses and expressions, as if time had been rewound. She opens her mouth and starts sharply in Russian: «Ты всегда…», then stops herself mid-word, glances down and presses the bracelet again. When she speaks, her teeth are straight, even and naturally white. Sound: their voices only, quiet kitchen room tone, the soft electronic click of the bracelet. No music. Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores, no beauty filter, no retouching, no plastic or waxy skin, realistic hands with five natural fingers each, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
+```
+
+## Генерация 2: дубль 3 (5 с), после утверждения первой
+
+- **Модель:** та же, 5 с, 720p, 9:16, со звуком. 35 кредитов (Flash около 7–8).
+- **Референсы:**
+  - `start_image`: первый кадр генерации 1, вырежу его и загружу;
+  - `image_references`: аватары героини и героя.
+
+```
+Vertical 9:16, a single continuous locked-off static shot that starts exactly on the start frame: the same medium two-shot from a 45-degree angle, the same kitchen, light, clothes, hair, earring, nails and black bracelet. The woman from the first reference image and the man from the second reference image: keep both faces exactly as in the references. She says nothing at first. She exhales, her angry face softens, she steps closer and takes his hand in both of hers and quietly says in Russian: «Прости.» He looks at her calmly and gently, almost with pity, and says softly in Russian: «Я ухожу. Я давно решил.» Her face freezes in panic; she presses the bracelet on her left wrist again and again. When she speaks, her teeth are straight, even and naturally white. Sound: their voices only, quiet kitchen room tone, the soft clicks of the bracelet. No music. Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores, no beauty filter, no plastic or waxy skin, realistic hands with five natural fingers each, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
+```
