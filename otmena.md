@@ -46,3 +46,11 @@ Three shots joined by hard cuts, vertical 9:16, one tense late-evening argument 
 ```
 Vertical 9:16, a single continuous locked-off static shot that starts exactly on the start frame: the same medium two-shot from a 45-degree angle, the same kitchen, light, clothes, hair, earring, nails and black bracelet. The woman from the first reference image and the man from the second reference image: keep both faces exactly as in the references. She says nothing at first. She exhales, her angry face softens, she steps closer and takes his hand in both of hers and quietly says in Russian: «Прости.» He looks at her calmly and gently, almost with pity, and says softly in Russian: «Я ухожу. Я давно решил.» Her face freezes in panic; she presses the bracelet on her left wrist again and again. When she speaks, her teeth are straight, even and naturally white. Sound: their voices only, quiet kitchen room tone, the soft clicks of the bracelet. No music. Ultra-realistic live-action footage, shot on ARRI Alexa with a 50mm lens. Natural skin texture with visible pores, no beauty filter, no plastic or waxy skin, realistic hands with five natural fingers each, natural micro-expressions, subtle film grain, true-to-life colors, real-world practical lighting.
 ```
+
+## Вариант на Muse Video 2.0 (Meta)
+
+- **Цена:** около 1 кредита за секунду. Все 11 с одной генерацией стоят 11 кредитов (на Seedance 2.6 в 720p вышло бы 77).
+- **Возможности:** только 720p, длина 4–30 с, звук генерируется сразу. Референсы: до 20 картинок и до 5 видео.
+- **Главное отличие:** у Muse нельзя задать стартовый кадр. Поэтому все три дубля делаем одной генерацией на 11–12 с. Камера стоит неподвижно; после каждого нажатия на браслет склейка возвращает в тот же кадр и те же позы. Мелкие расхождения прячет рябь перемотки. Плюс в том, что внутри одной генерации лица, одежда и свет совпадают сами.
+- **Что ещё не проверено:** насколько точно Muse держит лицо и как он говорит по-русски. Сначала делаем один тест.
+- **Аватары:** через Muse Image 2.0. Картинка 2K стоит 0.25 кредита.
